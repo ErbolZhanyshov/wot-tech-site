@@ -37,6 +37,8 @@ This project was developed as a large front-end practice project to improve my s
 ---
 
 ## Author
-
 Erbol Zhanyshov
+
+- 🌐 Live Site: https://erbolzhanyshov.github.io/wot-tech-site/ -
+- 💻 GitHub Repo: https://github.com/ErbolZhanyshov/wot-tech-site
 
