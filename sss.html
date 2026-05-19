@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+  <script src="../assets/js/color-modes.js"></script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.122.0">
+  <title> WoT - SSS</title>
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/heroes/">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background-color: #f3f3f3;
+      font-family: 'Fira Sans', sans-serif;
+    }
+
+
+    .navbar {
+      background-color: #006afff4;
+      width: 100%;
+      height: 120px ;
+
+    }
+
+    .navbar-brand {
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .navbar-nav .nav-link {
+      color: #fff;
+      margin-left: 70px;
+      font-size: 18px;
+      font-weight: 420;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #7812e4;
+      text-decoration: overline;
+    }
+
+    .search-box {
+      display: flex;
+      max-width: 600px;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      outline: none;
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 4px;
+      background-color: #8200fb;
+      margin: 0 -30;
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@500&display=swap');
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+
+      to {
+        width: 20ch;
+        /* Yazının tamamını gösteren uzunluk */
+      }
+    }
+
+    @keyframes blink {
+      from {
+        border-color: transparent;
+      }
+
+      to {
+        border-color: black;
+      }
+    }
+
+    .animated-text {
+      font-family: 'Fira Sans', sans-serif;
+      font-size: 48px;
+      font-weight: bold;
+      color: #333333;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid transparent;
+      width: fit-content;
+      animation: typing 8s steps(50) infinite, blink 1s step-end infinite;
+      margin-top: 20px;
+      padding-left: 20px;
+    }
+    
+    .text-h2 {
+      justify-content: center;
+      display: flex;
+      text-decoration: underline;
+      color: #8200fb;
+      margin-top: 12px;
+      margin-bottom: -50px;
+    }
+
+
+    #animated-text {
+      font-size: 48px;
+      font-weight: bold;
+      color: #8200fb;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid #333333;
+    }
+  </style>
+
+  <link href="site.projesi/css/heroes.css" rel="stylesheet">
+  <link href="site.projesi/css/main.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <div class="text-center my-4">
+       <a href="index.html">
+        <img src="site.projesi/img/wot.png" style="width: 140px; height: auto; margin-top: -15px;" alt="Site Logo" class="logo">
+       </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">ANA SAYFA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="hakkimda.html">HAKKIMDA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sss.html">SSS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#iletisim">İLETİŞİM</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-light" style="margin-top: 8px; margin-left: 80px;" href="#quesion">SORU SOR</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="text-h2">
+      <h2 id="animated-text" class="animated-text">SIKÇA SORULAN SORULAR</h2>
+    </div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/wot.png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700"
+            height="500" loading="lazy">
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Neden "WoT"</h1>
+          <p class="lead" style="font-weight: 400;">Site adı olarak 'WoT' seçilmesinin birkaç önemli sebebi var. İlk
+            olarak, 'World of Technology' kısaltması, sitenin içerik odaklı misyonunu yansıtıyor. İkincisi, kısa ve
+            akılda kalıcı bir isim olması, ziyaretçilerin siteyi kolayca hatırlamasını sağlıyor. Ayrıca teknoloji
+            dünyasına dair güncel ve kapsamlı bilgiler sunarak, her seviyeden teknoloji meraklısına hitap etmeyi
+            amaçlıyoruz.</p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="b-example-divider"></div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/web27.jpeg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes"
+            width="700" height="500" loading="lazy">
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Veri Tabanı Ne İşe Yarar?</h1>
+          <p class="lead" style="font-weight: 400;">
+            💬 Mesajların kaybolmuyor, çünkü veri tabanı onları saklıyor. <br>
+            🛒 Bir alışveriş sitesinde sipariş verdiğinde, stok bilgisi veri tabanında güncelleniyor. <br>
+            <br>
+            Veri tabanı, kullanıcı verilerinden ürün bilgilerine kadar her türlü bilgiyi hızlı, güvenli ve düzenli bir
+            şekilde saklamamıza olanak tanır. <br>
+          </p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="dropdown.html">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="b-example-divider"></div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/web23.jpeg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700"
+            height="500" loading="lazy">
+
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Bulut tabanlı proje ne demek?</h1>
+          <p class="lead" style="font-weight: 400;">Bulut tabanlı proje, yazılım, veri veya uygulamaların fiziksel bir
+            bilgisayarda veya sunucuda değil, internet üzerinden erişilebilen uzaktaki sunucularda (bulut)
+            barındırıldığı ve çalıştırıldığı projelerdir. Bu projeler, kullanıcıların herhangi bir cihazdan, herhangi
+            bir yerden internete bağlanarak projeye erişmesini sağlar. <br>
+
+            🎯 Kısaca: Bilgisayarınızda veya sunucunuzda değil, internet üzerinde çalışan projelere bulut tabanlı
+            projeler denir.
+
+            .</p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="dropdown.html">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="b-example-divider"></div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/web26.jpeg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes"
+            width="700" height="500" loading="lazy">
+
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Veri Tabanı nedir?</h1>
+          <p class="lead" style="font-weight: 400;">Bir veritabanı, kolay erişim, yönetim ve güncelleme için ayarlanmış
+            bilgidir. Bilgisayar veritabanları genellikle satış işlemleri, müşteri verileri, finansallar ve ürün
+            bilgileri gibi bilgileri içeren veri kayıtlarının veya dosyalarının toplamlarını depolar.</p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="dropdown.html">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="b-example-divider"></div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/Python.jpeg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes"
+            width="700" height="500" loading="lazy">
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Python nedir ne işe yarar?"</h1>
+          <p class="lead" style="font-weight: 400;">Python, sade görünümlü ama güçlü bir programlama dili, bir
+            bilgisayar dilinden daha fazlası… O bir sihirli anahtar! 🔑
+            Web siteleri, oyunlar, yapay zeka projeleri ve hatta sosyal medya uygulamaları… Bunların hepsinin arkasında
+            Python olabilir. Peki, neden herkes Python’u bu kadar seviyor?</p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="https://www.techcareer.net/blog/python-nedir-ve-kimler-icindir">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="b-example-divider"></div>
+
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="site.projesi/img/js.jpeg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700"
+            height="500" loading="lazy">
+
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">💻 JavaScript Nedir?</h1>
+          <p class="lead" style="font-weight: 400;">JavaScript, web sitelerini interaktif ve dinamik hale getiren güçlü
+            bir programlama dilidir. Web geliştirme dünyasında "ön yüz (front-end)" programlamanın temel taşlarından
+            biri olan JavaScript, modern web uygulamalarının vazgeçilmez bir parçasıdır. Kullanıcılarla etkileşim kuran
+            özellikler, animasyonlar, veri işleme, canlı güncellemeler ve daha pek çok işlem JavaScript sayesinde
+            gerçekleştirilir.</p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <a href="https://www.patika.dev/blog/javascript-nedir-ne-ise-yarar">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Açıklama</button>
+            </a>
+
+            <a href="#quesion">
+              <button type="button" class="btn btn-outline-secondary btn-lg px-4">Soru sor</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <footer id="quesion">
+      <section class="сomments">
+        <div class="contact">
+          <h2 class="contact-textt">Bizimle İletişime Geçin</h2>
+          <form onsubmit="showThankYouMessage(event)">
+            <input type="text" name="name" placeholder="Adınız Soyadınız" required>
+            <input type="email" name="email" placeholder="Email Adresiniz" required>
+            <textarea name="message" placeholder="Soruyu Buraya Yazın" rows="4" required></textarea>
+            <button type="submit">Mesaj Gönder</button>
+          </form>
+        </div>
+      </section>
+    </footer>
+
+    <p style="width: 1px; margin-bottom: 3%; margin-top: 3%;">.</p>
+
+    <footer id="iletisim">
+      <footer class="site-footer">
+        <div class="footer-bottom">
+          <h1>BENİ TAKİP EDİN!</h1>
+          <ul class="wrapper">
+            <a href="https://www.instagram.com/janyshov_07/">
+              <li class="icon instagram">
+                <span class="tooltip">Instagram</span>
+                <img src="site.projesi/img/instagram.png" alt="Instagram">
+              </li>
+            </a>
+            <li class="icon facebook">
+              <span class="tooltip">Facebook</span>
+              <img src="site.projesi/img/facebook.png" alt="Facebook" class="custom-ikon">
+            </li>
+            <li class="icon github">
+              <span class="tooltip">Github</span>
+              <img src="site.projesi/img/github.png" alt="">
+            </li>
+            <li class="icon twitter">
+              <span class="tooltip">Twitter</span>
+              <img src="site.projesi/img/twiter.png" alt="Twiter">
+            </li>
+            <a href="https://t.me/inst_janyshov_07">
+              <li class="icon telegram">
+                <span class="tooltip">Telegram</span>
+                <img src="site.projesi/img/telegram.png" alt="Telegram">
+              </li>
+            </a>
+          </ul>
+        </div>
+      </footer>
+    </footer>
+
+  </main>
+  <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script src="site.projesi/js/hakkimda.js"></script>
+
+</body>
+
+</html>
